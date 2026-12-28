@@ -1,4 +1,4 @@
-import { useState, type formEvent } from 'react'
+import { useState, type FormEvent } from 'react'
 import { CHAIN_LABEL, SITE_TITLE, TELEGRAM_URL, X_POST_URL } from './config'
 
 type Submission = { walletAddress: string; xUsername: string; submittedAt: string }
