@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { allSubmissions } from './_store'
+import { allSubmissions } from './_store.js'
 type Request = IncomingMessage & { headers: IncomingMessage['headers']; query?: Record<string, string | string[] | undefined> }
 export default async function handler(req: Request, res: ServerResponse) {
   if (req.method !== 'GET') { res.setHeader('Allow', 'GET'); res.statusCode = 405; return res.end(JSON.stringify({ error: 'Method not allowed.' })) }
