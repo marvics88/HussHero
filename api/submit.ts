@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { saveSubmission, type Submission } from './_store'
+import { saveSubmission, type Submission } from './_store.js'
 type Request = IncomingMessage & { body?: unknown }
 const send = (res: ServerResponse, status: number, body: object) => { res.statusCode = status; res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(body)) }
 export default async function handler(req: Request, res: ServerResponse) {
